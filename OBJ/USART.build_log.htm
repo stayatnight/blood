@@ -1,0 +1,120 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.37.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: k Administrator, k, LIC=GMZI6-D1AXL-PCGJ8-3ZFB0-MU3X7-CZ4RC
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.37.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC960\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.37.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      Segger\JL2CM3.dll V2.99.42.0
+Dialog DLL:      TCM.DLL V1.56.1.0
+ 
+<h2>Project:</h2>
+C:\Users\Administrator\Desktop\blood\USER\USART.uvprojx
+Project File Date:  11/20/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC960\Bin'
+Rebuild target 'Target 1'
+compiling system_stm32f10x.c...
+compiling dma.c...
+compiling stm32f10x_it.c...
+compiling GPIO.c...
+compiling parameter.c...
+parameter.c(14): warning:  #188-D: enumerated type mixed with another type
+parameter.c(23): warning:  #188-D: enumerated type mixed with another type
+parameter.c: 2 warnings, 0 errors
+compiling main.c...
+main.c(24): warning:  #177-D: variable "len"  was declared but never referenced
+  	 u16 len,t;
+main.c(24): warning:  #177-D: variable "t"  was declared but never referenced
+  	 u16 len,t;
+main.c: 2 warnings, 0 errors
+compiling adc.c...
+compiling flash.c...
+compiling hc05.c...
+compiling rtc.c...
+compiling task.c...
+..\HARDWARE\TASK\task.c(244): warning:  #223-D: function "u2_printf" declared implicitly
+  			u2_printf("%d,",x);		 
+..\HARDWARE\TASK\task.c(206): warning:  #550-D: variable "y"  was set but never used
+    u16 x,y,hello;
+..\HARDWARE\TASK\task.c(206): warning:  #177-D: variable "hello"  was declared but never referenced
+    u16 x,y,hello;
+..\HARDWARE\TASK\task.c(466): warning:  #223-D: function "u2_printf" declared implicitly
+  u2_printf("%d,%d,%f,%d",sData_single_management.YALI_PD_insert_mmgh,sData_single_management.YALI_PS_insert_mmgh,HR_BPM,code);
+..\HARDWARE\TASK\task.c(318): warning:  #177-D: variable "cut"  was declared but never referenced
+  	u16 cut;
+..\HARDWARE\TASK\task.c(328): warning:  #550-D: variable "max1"  was set but never used
+  	u16 max1=0;
+..\HARDWARE\TASK\task.c(725): warning:  #111-D: statement is unreachable
+  				printf("xxx");
+..\HARDWARE\TASK\task.c(925): warning:  #223-D: function "u2_printf" declared implicitly
+  				u2_printf("string_temp_time_date_syn_measure\r\n");
+..\HARDWARE\TASK\task.c: 8 warnings, 0 errors
+assembling startup_stm32f10x_hd.s...
+compiling timer.c...
+compiling core_cm3.c...
+compiling wkup.c...
+..\HARDWARE\WKUP\wkup.c(18): warning:  #1-D: last line of file ends without a newline
+  }
+..\HARDWARE\WKUP\wkup.c: 1 warning, 0 errors
+compiling iwdg.c...
+compiling delay.c...
+compiling sys.c...
+compiling usart.c...
+compiling usart2.c...
+compiling stm32f10x_gpio.c...
+compiling misc.c...
+compiling stm32f10x_usart.c...
+compiling stm32f10x_adc.c...
+compiling stm32f10x_dma.c...
+compiling stm32f10x_bkp.c...
+compiling stm32f10x_pwr.c...
+compiling stm32f10x_rtc.c...
+compiling stm32f10x_exti.c...
+compiling stm32f10x_flash.c...
+compiling stm32f10x_rcc.c...
+compiling stm32f10x_iwdg.c...
+compiling stm32f10x_tim.c...
+linking...
+Program Size: Code=24334 RO-data=1110 RW-data=296 ZI-data=25832  
+FromELF: creating hex file...
+"..\OBJ\USART.axf" - 0 Error(s), 13 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM.CMSIS.5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil.STM32F1xx_DFP.2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+  D:/program/keil/pack/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+  D:/program/keil/pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.6.0
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
